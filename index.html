@@ -397,7 +397,7 @@ async function enviarPlanilla() {
 function panelRegistro() {
   const r = CAPA.registro;
   let b = '<div class="barra"><button class="secundario" onclick="copiarCodigo()">Copiar código de resultado</button>';
-  if (r.forms.enlace) b += '<button class="primario" onclick="abrirFormulario()">Abrir formulario con mis datos</button>';
+  if (r.forms.enlace) b += '<button class="primario" onclick="abrirFormulario()">Completar el formulario y Enviar</button>';
   if (r.planilla.url) b += '<button class="primario" id="btn-planilla" onclick="enviarPlanilla()">Enviar mi recorrido a la planilla</button>';
   b += '</div>';
   return `<section class="tarjeta"><h2>Registro de tu recorrido</h2>
